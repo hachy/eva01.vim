@@ -4,20 +4,27 @@ A dark color scheme for Vim/Neovim
 
 ## Installation
 
+Using `vim.pack` (Neovim 0.12+)
+
+```lua
+vim.pack.add { "https://github.com/hachy/eva01.vim" }
+vim.cmd.colorscheme "eva01"
+-- Use "eva01-LCL" for the alternative variant.
+```
+
 Using [lazy.nvim](https://github.com/folke/lazy.nvim)
 
 ```lua
-require('lazy').setup {
+require("lazy").setup {
   {
     "hachy/eva01.vim",
     lazy = false,
     priority = 1000,
     config = function()
       vim.cmd.colorscheme "eva01"
-      -- or
-      -- vim.cmd.colorscheme "eva01-LCL"
+      -- Use "eva01-LCL" for the alternative variant.
     end,
-  }
+  },
 }
 ```
 
@@ -27,8 +34,7 @@ Using [vim-plug](https://github.com/junegunn/vim-plug)
 Plug 'hachy/eva01.vim', { 'branch': 'main' }
 
 colorscheme eva01
-" or
-" colorscheme eva01-LCL
+" Use "eva01-LCL" for the alternative variant.
 ```
 
 #### Screenshots
