@@ -24,10 +24,29 @@ figure {
   margin: 0;
 }
 
+:root {
+  font-family:
+    Inter, "Hiragino Sans", "Yu Gothic UI", "Yu Gothic", "Noto Sans JP",
+    "Noto Sans CJK JP", Meiryo, sans-serif;
+
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
 body {
-  font: 400 16px/1.5 '游ゴシック体', 'Yu Gothic', YuGothic, 'ヒラギノ角ゴ Pro', 'Hiragino Kaku Gothic Pro', Roboto, Helvetica, Arial, sans-serif;
+  margin: 0;
   color: #fff;
   background: #2c313a;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
 }
 
 h1,
@@ -52,9 +71,7 @@ img {
 }
 
 .wrapper {
-  max-width: 1020px;
-  padding-right: 30px;
-  padding-left: 30px;
+  max-width: 1080px;
   margin-right: auto;
   margin-left: auto;
 }
@@ -64,7 +81,7 @@ img {
 .footer-col-wrapper::after {
   display: table;
   clear: both;
-  content: '';
+  content: "";
 }
 
 .site-header {
@@ -96,20 +113,19 @@ img {
   width: 50%;
   height: 40px;
   line-height: 40px;
-  color: #666;
+  color: #9aa2b1;
   text-align: center;
   cursor: pointer;
   border-bottom: 2px solid #666;
   transition: all 0.3s ease-in;
 }
 
-input[name='tab-item'] {
+input[name="tab-item"] {
   display: none;
 }
 
 .tab-content {
   display: none;
-  padding: 40px;
   overflow: hidden;
   clear: both;
 }
@@ -124,183 +140,8 @@ input[name='tab-item'] {
   border-bottom: 2px solid #bc7efa;
 }
 
-.scale-img {
+.screenshot {
   width: 100%;
   height: auto;
-  margin-bottom: 40px;
-  transition: 0.1s;
-}
-
-.scale-img:hover {
-  cursor: pointer;
-  transform: scale(1.1);
-}
-
-.color-sample-wrapper {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 30px;
-}
-
-.color-sample {
-  min-width: 20px;
-  height: 20px;
-  margin: 10px;
-  background: #fff;
-  border-radius: 10%;
-}
-
-button {
-  padding: 0;
-  cursor: pointer;
-  background-color: transparent;
-  border: none;
-  outline: none;
-  appearance: none;
-}
-
-.tooltip {
-  position: relative;
-  min-width: 20px;
-  height: 20px;
-  cursor: pointer;
-}
-
-.tooltip-text {
-  position: absolute;
-  bottom: -30px;
-  left: 50%;
-  display: inline-block;
-  padding: kpx;
-  font-size: 0.8rem;
-  line-height: 1.3;
-  color: #fff;
-  white-space: nowrap;
-  visibility: hidden;
-  background: #000;
-  border-radius: 3px;
-  opacity: 0;
-  transition: 0.3s ease-in;
-  transform: translateX(-50%);
-}
-
-.tooltip:hover .tooltip-text {
-  visibility: visible;
-  opacity: 1;
-}
-
-.color00 {
-  background: #a786ff;
-}
-
-.color01 {
-  background: #c25ae6;
-}
-
-.color02 {
-  background: #875faf;
-}
-
-.color03 {
-  background: #87ff5f;
-}
-
-.color04 {
-  background: #9cda7c;
-}
-
-.color05 {
-  background: #7ca8de;
-}
-
-.color06 {
-  background: #db6088;
-}
-
-.color07 {
-  background: #e39e74;
-}
-
-.color08 {
-  background: #6e4c28;
-}
-
-.color09 {
-  background: #dedc52;
-}
-
-.color10 {
-  background: #cfa1ed;
-}
-
-.color11 {
-  background: #bec7d1;
-}
-
-.color12 {
-  background: #8784ad;
-}
-
-.color13 {
-  background: #000;
-  border: 1px solid #ccc;
-}
-
-/* eva01-LCL */
-
-.color00-lcl {
-  background: #ab92fc;
-}
-
-.color01-lcl {
-  background: #ce67f0;
-}
-
-.color02-lcl {
-  background: #875faf;
-}
-
-.color03-lcl {
-  background: #87ff5f;
-}
-
-.color04-lcl {
-  background: #9cda7c;
-}
-
-.color05-lcl {
-  background: #85b0e6;
-}
-
-.color06-lcl {
-  background: #db6088;
-}
-
-.color07-lcl {
-  background: #e39e74;
-}
-
-.color08-lcl {
-  background: #6e4c28;
-}
-
-.color09-lcl {
-  background: #dedc52;
-}
-
-.color10-lcl {
-  background: #cfa1ed;
-}
-
-.color11-lcl {
-  background: #ccd2d9;
-}
-
-.color12-lcl {
-  background: #a1a0ad;
-}
-
-.color13-lcl {
-  background: #242629;
-  border: 1px solid #ccc;
+  padding: 40px;
 }
