@@ -2,6 +2,8 @@
 
 A dark color scheme for Vim/Neovim
 
+![screenshot_1](https://hachy.github.io/eva01.vim/assets/images/screenshot_main.png)
+
 ## Installation
 
 Using `vim.pack` (Neovim 0.12+)
@@ -36,11 +38,3 @@ Plug 'hachy/eva01.vim', { 'branch': 'main' }
 colorscheme eva01
 " Use "eva01-LCL" for the alternative variant.
 ```
-
-#### Screenshots
-
-##### eva01
-![screenshot_1](https://hachy.github.io/eva01.vim/assets/images/screenshot_1.png)
-
-##### eva01-LCL
-![screenshot_2](https://hachy.github.io/eva01.vim/assets/images/screenshot_lcl_1.png)
