@@ -39,11 +39,11 @@ hi ModeMsg ctermfg=119 ctermbg=NONE cterm=bold guifg=#87FF5F guibg=NONE gui=bold
 hi MoreMsg ctermfg=119 ctermbg=NONE cterm=bold guifg=#87FF5F guibg=NONE gui=bold
 hi NonText ctermfg=234 ctermbg=NONE cterm=NONE guifg=#6e4c28 guibg=NONE gui=NONE
 hi Normal ctermfg=252 ctermbg=NONE cterm=NONE guifg=#bec7d1 guibg=#000000 gui=NONE
-hi NormalFloat ctermfg=252 ctermbg=16 cterm=NONE guifg=#bec7d1 guibg=#101e0b gui=NONE
+hi NormalFloat ctermfg=252 ctermbg=16 cterm=NONE guifg=#bec7d1 guibg=#0b1507 gui=NONE
 hi FloatBorder ctermfg=156 ctermbg=NONE cterm=NONE guifg=#9cda7c guibg=NONE gui=NONE
 hi FloatTitle ctermfg=156 ctermbg=NONE cterm=NONE guifg=#9cda7c guibg=NONE gui=NONE
 
-hi Pmenu ctermfg=119 ctermbg=240 cterm=NONE guifg=#9cda7c guibg=#1b3313 gui=NONE
+hi Pmenu ctermfg=119 ctermbg=240 cterm=NONE guifg=#9cda7c guibg=#14260e gui=NONE
 hi PmenuBorder ctermfg=119 ctermbg=NONE cterm=NONE guifg=#9cda7c guibg=NONE gui=NONE
 hi PmenuKind ctermfg=119 ctermbg=NONE cterm=NONE guifg=#9cda7c guibg=NONE gui=NONE
 hi PmenuKindSel ctermfg=16 ctermbg=119 cterm=bold guifg=#000000 guibg=#9cda7c gui=bold
